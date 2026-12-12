@@ -254,16 +254,6 @@ a:hover {
   margin-bottom: 28px;
 }
 
-.section-eyebrow {
-  display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--utm-maroon);
-  margin-bottom: 6px;
-}
-
 .section-title {
   margin: 0;
   font-size: 1.75rem;
