@@ -952,8 +952,15 @@ a:hover {
 .footer-contact {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
   gap: 10px;
+}
+
+.footer-contact-label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-secondary);
 }
 
 .footer-contact-link {
