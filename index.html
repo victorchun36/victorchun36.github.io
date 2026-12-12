@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +9,9 @@
   <script>
     (function () {
       try {
-        if (localStorage.getItem("theme") === "dark") {
+        if (localStorage.getItem("theme") === "light") {
+          document.documentElement.removeAttribute("data-theme");
+        } else {
           document.documentElement.setAttribute("data-theme", "dark");
         }
       } catch (e) {}
@@ -34,7 +36,7 @@
       </nav>
 
       <div class="header-controls">
-        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle dark/light theme">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode" aria-pressed="true" title="Toggle dark/light theme">
           <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
           </svg>
