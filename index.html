@@ -3,42 +3,1053 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
+  <title>Chun Wai Xiang | SCST1133 Data Engineering E-Portfolio</title>
+  <meta name="description" content="SCST1133 Data Engineering Ecosystem E-Portfolio by Chun Wai Xiang, Faculty of Computing, Universiti Teknologi Malaysia (UTM).">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark">CW</span>
+        <span>Chun Wai Xiang <span class="brand-sub">· SCST1133</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#learning-journey">Learning Journey</a>
+        <a class="nav-link" href="#selected-work">Selected Work</a>
+        <a class="nav-link" href="#summary">Summary</a>
+        <a class="nav-link" href="#sources">Sources</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost" data-open-checklist>
+          Rubric &amp; Checklist <span id="checklist-count-badge" class="checklist-badge">0/6</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+      <a class="nav-link" href="#home">A. Home &amp; Profile</a>
+      <a class="nav-link" href="#learning-journey">B. Learning Journey</a>
+      <a class="nav-link" href="#selected-work">C–D. Selected Work &amp; Reflections</a>
+      <a class="nav-link" href="#summary">E. Course Learning Summary</a>
+      <a class="nav-link" href="#sources">F. Sources &amp; Acknowledgements</a>
     </nav>
   </header>
 
   <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
+    <!-- ====================================================================
+         SECTION A: HOME AND PROFESSIONAL PROFILE
+         ==================================================================== -->
+    <section id="home" class="section hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <div class="hero-identity">
+              <!-- Replace inner text with <img src="images/profile-photo.jpg" alt="Chun Wai Xiang"> once ready -->
+              <div class="avatar-slot" role="img" aria-label="Profile photo placeholder for Chun Wai Xiang">
+                <span>CW</span>
+                <span class="avatar-hint">profile-photo.jpg</span>
+              </div>
+              <div>
+                <div class="course-pill">SCST1133 Data Engineering Ecosystem · Sec 04 · 2026/2027</div>
+                <h1 class="hero-name">Chun Wai Xiang</h1>
+                <p class="hero-role">First-Year Computer Science (Data Engineering) Student · UTM</p>
+              </div>
+            </div>
+
+            <p class="hero-bio">
+              Undergraduate student in the Bachelor of Computer Science (Data Engineering) programme at the
+              Faculty of Computing, Universiti Teknologi Malaysia (UTM). This public e-portfolio documents my
+              progression across SCST1133—from computing foundations and the modern data landscape to
+              constructing data engineering lifecycles and developing ethical, human-centered prototypes.
+            </p>
+
+            <div class="hero-links">
+              <a class="btn btn-primary" href="https://github.com/victorchun" target="_blank" rel="noopener noreferrer">
+                GitHub Profile (@victorchun)
+              </a>
+              <button
+                type="button"
+                id="copy-portfolio-url"
+                class="btn btn-outline"
+                data-url="https://victorchun.github.io/scst1133-eportfolio/"
+              >
+                Copy E-Portfolio URL
+              </button>
+              <a class="btn btn-ghost" href="#selected-work">
+                Browse Artifacts (6)
+              </a>
+            </div>
+
+            <div class="privacy-note">
+              <span>✓ Public-Safe Profile: Private phone number, home/hostel address, and credentials are intentionally omitted.</span>
+            </div>
+          </div>
+
+          <!-- Official UTM Faculty of Computing Logo & Course Metadata -->
+          <aside class="fc-logo-panel" aria-label="Official UTM Faculty of Computing Branding and Course Info">
+            <div class="fc-logo-box">
+              <!-- To display the official logo without altering its proportions or colors,
+                   place utm-fc-logo.png in images/ and uncomment the line below:
+                   <img src="images/utm-fc-logo.png" alt="Universiti Teknologi Malaysia — Faculty of Computing Logo"> -->
+              <div class="fc-logo-title">UTM Faculty of Computing (FC) Logo</div>
+              <div class="fc-logo-caption">
+                Insert official unmodified logo at <code>images/utm-fc-logo.png</code>.<br>
+                Displayed with <code>object-fit: contain</code> (do not alter proportions or colors).
+              </div>
+            </div>
+
+            <ul class="meta-list">
+              <li>
+                <span class="meta-label">Course</span>
+                <span class="meta-value">SCST1133 (Sec 04)</span>
+              </li>
+              <li>
+                <span class="meta-label">Lecturer</span>
+                <span class="meta-value">Dr. Mohd Shahizan Othman</span>
+              </li>
+              <li>
+                <span class="meta-label">Semester</span>
+                <span class="meta-value">Sem 1 · 2026/2027</span>
+              </li>
+              <li>
+                <span class="meta-label">Group</span>
+                <span class="meta-value">S04-G5</span>
+              </li>
+              <li>
+                <span class="meta-label">Published URL</span>
+                <span class="meta-value">victorchun.github.io/scst1133-eportfolio</span>
+              </li>
+              <li>
+                <span class="meta-label">LinkedIn (Optional)</span>
+                <span class="meta-value">[Add LinkedIn URL]</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <!-- Professional Profile Details Grid -->
+        <div class="profile-grid">
+          <div class="card">
+            <h2 class="card-title">Education Background</h2>
+            <div class="timeline-item">
+              <div class="timeline-title">Bachelor of Computer Science (Data Engineering)</div>
+              <div class="timeline-meta">Universiti Teknologi Malaysia (UTM), Faculty of Computing · 2026 – Present</div>
+              <p class="timeline-desc">
+                Core Year 1 coursework: SCST1133 Data Engineering Ecosystem, SCSE1013 Programming Technique I (C++),
+                SCSC1013 Digital Logic, and SCSS1013 Discrete Structures.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-title">Foundation in Life Science</div>
+              <div class="timeline-meta">Universiti Malaya (UM) · 2025 – 2026</div>
+              <p class="timeline-desc">
+                Built analytical problem-solving, quantitative reasoning, and scientific documentation habits prior to transitioning into Computer Science and Data Engineering.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Relevant Roles &amp; Experience</h2>
+            <div class="timeline-item">
+              <div class="timeline-title">AI Workflow Executive (Contract)</div>
+              <div class="timeline-meta">LogomaniacPlus</div>
+              <p class="timeline-desc">
+                Worked on structured AI-assisted workflows and digital process execution.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-title">Malay–English Translator</div>
+              <div class="timeline-meta">Apicel Ekamus</div>
+              <p class="timeline-desc">
+                Delivered accurate bilingual language translation and terminology consistency.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-title">Member 1 — Group S04-G5</div>
+              <div class="timeline-meta">SCST1133 Data Engineering Lifecycle Video Project · Nov 2026</div>
+              <p class="timeline-desc">
+                Led the Introduction and Data Generation stage analysis for our Waze case study.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Technical Skills &amp; Interests</h2>
+            <div class="tag-group" style="margin-bottom: 14px;">
+              <span class="tag">C++ (SCSE1013)</span>
+              <span class="tag">HTML / CSS / JavaScript</span>
+              <span class="tag">Git &amp; GitHub Pages</span>
+              <span class="tag">Data Engineering Lifecycle</span>
+              <span class="tag">AWS IAM / VPC / EC2</span>
+              <span class="tag">Digital Logic</span>
+              <span class="tag">Discrete Structures</span>
+              <span class="tag">Figma (Prototyping)</span>
+            </div>
+            <p class="timeline-desc">
+              <strong>Interests &amp; Direction:</strong> Data engineering pipelines, cloud infrastructure,
+              artificial intelligence research, and trilingual technical communication (English, Chinese, Bahasa Melayu).
+            </p>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Courses, Certificates &amp; Learning Activities</h2>
+            <div class="timeline-item">
+              <div class="timeline-title">AWS Academy Cloud Foundations (In Progress)</div>
+              <div class="timeline-meta">Amazon Web Services Academy · 2026</div>
+              <p class="timeline-desc">
+                Hands-on lab practice covering IAM permissions (Lab 1), VPC networking &amp; CIDR subnets (Module 5 &amp; Lab 2), and Amazon EC2 instances (Lab 3).
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-title">Workshops, Badges &amp; Honours</div>
+              <div class="timeline-meta">2026/2027 Academic Session</div>
+              <p class="timeline-desc">
+                [Add UTM workshops, digital badges, hackathon participation, or leadership roles as completed during the semester.]
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
+    <!-- ====================================================================
+         SECTION B: LEARNING JOURNEY (6 CORE THEMES + 3 CLOs)
+         ==================================================================== -->
+    <section id="learning-journey" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section B · Course Progression</span>
+          <h2 class="section-title">Learning Journey Across SCST1133</h2>
+          <p class="section-lead">
+            Organised around the six core SCST1133 themes, connecting computing fundamentals, data landscape awareness,
+            industry collaboration, lifecycle engineering, governance, and design thinking to the three Course Learning Outcomes (CLOs).
+          </p>
+        </div>
+
+        <!-- 3 CLOs Strip -->
+        <div class="clo-grid">
+          <div class="clo-card">
+            <span class="clo-code tag-clo1">CLO1 · EXPLAIN</span>
+            <p>Explain fundamental information technology concepts and their role in data-driven systems using systems thinking.</p>
+          </div>
+          <div class="clo-card">
+            <span class="clo-code tag-clo2">CLO2 · CONSTRUCT</span>
+            <p>Construct a basic data engineering lifecycle using appropriate technologies, practices, and industry standards.</p>
+          </div>
+          <div class="clo-card">
+            <span class="clo-code tag-clo3">CLO3 · DEVELOP</span>
+            <p>Develop a prototype for a data engineering ecosystem and lifecycle while demonstrating ethical principles and professional responsibility.</p>
+          </div>
+        </div>
+
+        <!-- Filter by CLO -->
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Filter learning journey themes by CLO">
+            <button type="button" class="filter-pill active" data-journey-filter="all">All 6 Themes</button>
+            <button type="button" class="filter-pill" data-journey-filter="CLO1">CLO1 · Explain</button>
+            <button type="button" class="filter-pill" data-journey-filter="CLO2">CLO2 · Construct</button>
+            <button type="button" class="filter-pill" data-journey-filter="CLO3">CLO3 · Develop</button>
+          </div>
+        </div>
+
+        <!-- 6 Core Themes Grid -->
+        <div class="journey-grid">
+          <article class="journey-card" data-clos="CLO1">
+            <div class="journey-top">
+              <span class="journey-num">THEME 01</span>
+              <span class="tag tag-clo1">CLO1</span>
+            </div>
+            <h3>Foundations</h3>
+            <p>
+              Core computing concepts, hardware/software layers, and digital productivity tools (Git, GitHub, cloud labs)
+              that underpin reliable data-driven systems.
+            </p>
+            <div class="journey-link-box">
+              <strong>Connects to:</strong> Landscape &amp; Ecosystem · <em>Evidence: AWS Labs &amp; GitHub Pages setup</em>
+            </div>
+          </article>
+
+          <article class="journey-card" data-clos="CLO1">
+            <div class="journey-top">
+              <span class="journey-num">THEME 02</span>
+              <span class="tag tag-clo1">CLO1</span>
+            </div>
+            <h3>Landscape</h3>
+            <p>
+              Understanding how raw operational data becomes analytical value across modern data architectures,
+              databases, data warehouses, and cloud platforms.
+            </p>
+            <div class="journey-link-box">
+              <strong>Connects to:</strong> Ecosystem &amp; Lifecycle · <em>Evidence: Industry Talk &amp; Course Notes</em>
+            </div>
+          </article>
+
+          <article class="journey-card" data-clos="CLO1,CLO2">
+            <div class="journey-top">
+              <span class="journey-num">THEME 03</span>
+              <span class="tag tag-clo1">CLO1</span>
+            </div>
+            <h3>Ecosystem</h3>
+            <p>
+              How data engineers collaborate with software engineers, data scientists, analysts, and business stakeholders
+              within real industry environments.
+            </p>
+            <div class="journey-link-box">
+              <strong>Connects to:</strong> Lifecycle &amp; Responsibility · <em>Evidence: Industry Visit &amp; Talk</em>
+            </div>
+          </article>
+
+          <article class="journey-card" data-clos="CLO2">
+            <div class="journey-top">
+              <span class="journey-num">THEME 04</span>
+              <span class="tag tag-clo2">CLO2</span>
+            </div>
+            <h3>Lifecycle</h3>
+            <p>
+              Mapping the end-to-end Data Engineering Lifecycle—Generation, Storage, Ingestion, Transformation, and Serving—
+              supported by the six undercurrents.
+            </p>
+            <div class="journey-link-box">
+              <strong>Connects to:</strong> Responsibility · <em>Evidence: Waze Lifecycle Video &amp; Data Acquisition</em>
+            </div>
+          </article>
+
+          <article class="journey-card" data-clos="CLO3">
+            <div class="journey-top">
+              <span class="journey-num">THEME 05</span>
+              <span class="tag tag-clo3">CLO3</span>
+            </div>
+            <h3>Responsibility</h3>
+            <p>
+              Applying data management, security, privacy protection, governance, and ethical decision-making across
+              every stage of a data system.
+            </p>
+            <div class="journey-link-box">
+              <strong>Connects to:</strong> Innovation · <em>Evidence: Privacy-Safe Portfolio &amp; Ethics Reflections</em>
+            </div>
+          </article>
+
+          <article class="journey-card" data-clos="CLO3">
+            <div class="journey-top">
+              <span class="journey-num">THEME 06</span>
+              <span class="tag tag-clo3">CLO3</span>
+            </div>
+            <h3>Innovation</h3>
+            <p>
+              Exploring emerging trends in AI/data engineering and applying Design Thinking and Figma prototyping
+              to solve real-world user problems.
+            </p>
+            <div class="journey-link-box">
+              <strong>Connects to:</strong> Future Roadmap · <em>Evidence: Design Thinking &amp; Figma Project</em>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
+    <!-- ====================================================================
+         SECTION C & D: SELECTED WORK, EVIDENCE & 5-PART REFLECTIONS
+         ==================================================================== -->
+    <section id="selected-work" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Sections C &amp; D · Artifacts &amp; Critical Reflection</span>
+          <h2 class="section-title">Selected Work, Evidence &amp; Reflections</h2>
+          <p class="section-lead">
+            Substantive coursework artifacts aligned to SCST1133 CLOs. Each entry pairs verifiable evidence with a
+            structured five-point reflection covering purpose, concepts applied, challenges faced, CLO alignment, and next steps.
+          </p>
+        </div>
+
+        <!-- Filters & Reflection Toggle -->
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Filter artifacts by category">
+            <button type="button" class="filter-pill active" data-artifact-category="all">All (6)</button>
+            <button type="button" class="filter-pill" data-artifact-category="lifecycle-video">Lifecycle Video</button>
+            <button type="button" class="filter-pill" data-artifact-category="design-thinking">Design Thinking &amp; Figma</button>
+            <button type="button" class="filter-pill" data-artifact-category="industry-talk">Industry Talk</button>
+            <button type="button" class="filter-pill" data-artifact-category="industry-visit">Industry Visit</button>
+            <button type="button" class="filter-pill" data-artifact-category="data-acquisition">Data Acquisition</button>
+            <button type="button" class="filter-pill" data-artifact-category="other-evidence">Other Evidence</button>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter artifacts by CLO">
+            <button type="button" class="filter-pill active" data-artifact-clo="all">All CLOs</button>
+            <button type="button" class="filter-pill" data-artifact-clo="CLO1">CLO1</button>
+            <button type="button" class="filter-pill" data-artifact-clo="CLO2">CLO2</button>
+            <button type="button" class="filter-pill" data-artifact-clo="CLO3">CLO3</button>
+            <button type="button" id="toggle-all-reflections" class="btn btn-outline">Expand All Reflections</button>
+          </div>
+        </div>
+
+        <p id="artifact-visible-count" class="artifact-meta" style="margin: 0 0 16px;">
+          Showing 6 of 6 required artifacts
+        </p>
+
+        <div class="artifacts-list">
+          <!-- ARTIFACT 1: Data Engineering Lifecycle Video (Grounded in real coursework) -->
+          <article class="artifact-card" data-category="lifecycle-video" data-clos="CLO2">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 01 · Topic 03 · Group S04-G5 · Uploaded 30 Nov 2026</div>
+                <h3 class="artifact-title">Data Engineering Lifecycle Video — Waze Case Study</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo2">CLO2 · CONSTRUCT</span>
+                <span class="tag tag-status-ready">Grounded Draft</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              Four-member group video presentation analysing how <strong>Waze</strong> implements the Data Engineering
+              Lifecycle and its six undercurrents in a real-time navigation platform. As <strong>Member 1</strong>,
+              I presented the Introduction and the <strong>Data Generation</strong> stage across five source systems:
+              Mobile GPS &amp; Sensor Telemetry, Crowdsourced User Reports, Waze Map Editor, Partner &amp; Municipal Feeds,
+              and App &amp; Backend Operational Logs.
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">Video Link (YouTube)</div>
+                <div class="evidence-val">[Insert YouTube URL of Group S04-G5 Video]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Storyboard / Slides</div>
+                <div class="evidence-val"><code>artifacts/waze-lifecycle-slides.pdf</code> [Upload PDF]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">My Specific Role</div>
+                <div class="evidence-val">Member 1 · Introduction &amp; 5-Source Data Generation Analysis</div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-1" aria-expanded="true">
+              <span>Reflection on Artifact 01 (5 Required Prompts)</span>
+              <span class="toggle-label">Hide Reflection ▲</span>
+            </button>
+            <div id="ref-1" class="reflection-body open">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">
+                    I researched, scripted, and recorded the opening segment of our S04-G5 video to explain how Waze
+                    generates continuous real-world traffic signals before data ever enters ingestion pipelines.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">
+                    Applied the Data Engineering Lifecycle model (focusing on Source Systems &amp; Generation) and mapped
+                    heterogeneous streaming vs. batch sources (GPS telemetry, crowdsourced events, map edits, municipal APIs,
+                    and operational logs) alongside data quality and security undercurrents.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">
+                    Separating "generation" from "ingestion" was initially blurry because mobile clients buffer and transmit
+                    GPS pings rapidly. I resolved this by clearly distinguishing where data is created (sensors, users, editors,
+                    partners) from how it is transported downstream in my teammate's ingestion section.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO2</div>
+                  <p class="reflection-a">
+                    Directly demonstrates CLO2 by constructing a coherent, industry-grounded lifecycle breakdown for a
+                    high-volume system rather than treating data sources as an abstract black box.
+                  </p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">
+                    In future iterations, I would include a concise schema diagram comparing the JSON payload structure of
+                    a GPS telemetry ping against a crowdsourced hazard report to make source-system heterogeneity even clearer.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ARTIFACT 2: Design Thinking & Figma Project -->
+          <article class="artifact-card" data-category="design-thinking" data-clos="CLO3">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 02 · Innovation &amp; Prototyping · [Insert Date / Group]</div>
+                <h3 class="artifact-title">Design Thinking &amp; Figma Prototype Project</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo3">CLO3 · DEVELOP</span>
+                <span class="tag tag-status-draft">Ready to Populate</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              Human-centered Design Thinking project (Empathise, Define, Ideate, Prototype, Test) translating a real-world
+              data problem into an interactive <strong>Figma</strong> prototype. [Summarise your problem statement, target
+              users, core ideation choices, and your exact individual contribution here.]
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">Figma Prototype Link</div>
+                <div class="evidence-val">[Insert Public Figma Prototype URL]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Screenshots &amp; Report</div>
+                <div class="evidence-val"><code>images/figma-prototype.png</code> · <code>artifacts/design-thinking.pdf</code></div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Personal Contribution</div>
+                <div class="evidence-val">[Specify screens designed, user interviews, or data flow mapping]</div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-2" aria-expanded="false">
+              <span>Reflection on Artifact 02 (5 Required Prompts)</span>
+              <span class="toggle-label">Read 5-Part Reflection ▼</span>
+            </button>
+            <div id="ref-2" class="reflection-body">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">[Describe the problem you framed, the Figma prototype built, and the user need it addresses.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">[Explain how Design Thinking stages, Figma wireframing, and ethical data-flow design were applied.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">[Highlight a key trade-off during ideation or user testing and how your team adapted the prototype.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO3</div>
+                  <p class="reflection-a">[Connect the prototype to CLO3: developing a responsible, ethically aware data ecosystem solution.]</p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">[State one specific usability, accessibility, or backend data-pipeline enhancement you would build next.]</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ARTIFACT 3: Industry Talk -->
+          <article class="artifact-card" data-category="industry-talk" data-clos="CLO1">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 03 · Industry Engagement · [Insert Talk Date &amp; Speaker]</div>
+                <h3 class="artifact-title">Industry Talk — Poster, Report &amp; Key Takeaways</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo1">CLO1 · EXPLAIN</span>
+                <span class="tag tag-status-draft">Ready to Populate</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              Documentation and critical synthesis of the SCST1133 Industry Talk, examining how industry practitioners
+              architect data systems, collaborate across teams, and address real-world data challenges.
+              [Add speaker name, organisation, talk topic, and core takeaways.]
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">Event Poster / Visual</div>
+                <div class="evidence-val"><code>images/industry-talk-poster.png</code> [Upload Image]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Notes / Formal Report</div>
+                <div class="evidence-val"><code>artifacts/industry-talk.pdf</code> [Upload PDF]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Industry Connection</div>
+                <div class="evidence-val">[Link speaker insights to SCST1133 Ecosystem &amp; Landscape]</div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-3" aria-expanded="false">
+              <span>Reflection on Artifact 03 (5 Required Prompts)</span>
+              <span class="toggle-label">Read 5-Part Reflection ▼</span>
+            </button>
+            <div id="ref-3" class="reflection-body">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">[State the report/poster summary produced and why capturing practitioner insights mattered.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">[List specific architectures, roles, or industry standards discussed during the talk.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">[Note a gap between classroom theory and industry practice that surprised you or required extra research.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO1</div>
+                  <p class="reflection-a">[Explain how the talk strengthened your systems-thinking explanation of IT and data roles.]</p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">[Identify one industry tool, skill, or question you plan to explore further after this talk.]</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ARTIFACT 4: Industry Visit -->
+          <article class="artifact-card" data-category="industry-visit" data-clos="CLO1,CLO2">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 04 · Field Observation · [Insert Visit Date &amp; Host Organisation]</div>
+                <h3 class="artifact-title">Industry Visit — Observations, Evidence &amp; Takeaways</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo1">CLO1</span>
+                <span class="tag tag-clo2">CLO2</span>
+                <span class="tag tag-status-draft">Ready to Populate</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              On-site or virtual industry visit observing operational infrastructure, data management practices,
+              and professional team workflows. [Add host organisation, approved photos, and key operational observations.]
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">Approved Visit Photos</div>
+                <div class="evidence-val"><code>images/industry-visit.jpg</code> [Only approved photos]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Observation Report</div>
+                <div class="evidence-val"><code>artifacts/industry-visit-report.pdf</code> [Upload PDF]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Professional Takeaways</div>
+                <div class="evidence-val">[Key workflow, security, or workplace takeaways]</div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-4" aria-expanded="false">
+              <span>Reflection on Artifact 04 (5 Required Prompts)</span>
+              <span class="toggle-label">Read 5-Part Reflection ▼</span>
+            </button>
+            <div id="ref-4" class="reflection-body">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">[Describe your visit documentation/report and what aspects of the host organisation you analysed.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">[Connect observed infrastructure, governance, or workflows to SCST1133 ecosystem concepts.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">[Reflect on operational constraints observed (e.g., legacy systems, security rules, confidentiality).]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO1 &amp; CLO2</div>
+                  <p class="reflection-a">[Explain how observing real systems clarified both IT fundamentals and lifecycle practices.]</p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">[State how you will prepare differently for future technical visits or internship environments.]</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ARTIFACT 5: Data Acquisition Work -->
+          <article class="artifact-card" data-category="data-acquisition" data-clos="CLO2">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 05 · Lifecycle Practice · [Insert Assignment Date]</div>
+                <h3 class="artifact-title">Data Acquisition Work — Dataset, Method &amp; Quality Check</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo2">CLO2 · CONSTRUCT</span>
+                <span class="tag tag-status-draft">Ready to Populate</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              Practical data acquisition exercise documenting dataset selection, collection methods, tools used,
+              data quality checks (completeness, accuracy, consistency), and resulting outputs.
+              [Replace with your specific dataset name, collection method, and findings.]
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">Dataset &amp; Source</div>
+                <div class="evidence-val">[Dataset Name &amp; Verified Source URL / License]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Method &amp; Tools</div>
+                <div class="evidence-val">[e.g., API / CSV / Survey / Python / Spreadsheet cleaning]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Output Evidence</div>
+                <div class="evidence-val"><code>artifacts/data-acquisition.pdf</code> [Upload Output]</div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-5" aria-expanded="false">
+              <span>Reflection on Artifact 05 (5 Required Prompts)</span>
+              <span class="toggle-label">Read 5-Part Reflection ▼</span>
+            </button>
+            <div id="ref-5" class="reflection-body">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">[Describe the dataset acquired, your collection workflow, and the analytical goal.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">[Detail ingestion methods, schema validation, missing-value handling, and ethical sourcing.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">[Explain a data quality issue (missing fields, formatting inconsistency, bias) and how you handled it.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO2</div>
+                  <p class="reflection-a">[Show how hands-on acquisition demonstrates constructing the early stages of a reliable lifecycle.]</p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">[Describe how you would automate validation or expand metadata documentation next time.]</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ARTIFACT 6: Presentations & Other Selected Evidence -->
+          <article class="artifact-card" data-category="other-evidence" data-clos="CLO1,CLO2,CLO3">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 06 · Supporting Technical Evidence · Nov–Dec 2026</div>
+                <h3 class="artifact-title">Presentations &amp; Supporting Cloud / Computing Evidence</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo1">CLO1</span>
+                <span class="tag tag-clo2">CLO2</span>
+                <span class="tag tag-status-ready">Grounded Draft</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              Additional technical evidence reinforcing SCST1133 foundations and cloud infrastructure readiness:
+              <strong>AWS Academy Cloud Foundations Labs</strong> (IAM role/group access control in Lab 1, VPC CIDR
+              subnetting &amp; routing in Module 5 / Lab 2, and EC2 deployment in Lab 3) alongside Year 1 C++ structured
+              programming work (SCSE1013 Campus Shuttle Bus Seat &amp; Standing-Pass Allocator).
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">AWS Cloud Labs</div>
+                <div class="evidence-val">IAM Lab 1 · VPC Lab 2 · EC2 Lab 3 [Add screenshots/badges]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Presentation Slides</div>
+                <div class="evidence-val"><code>artifacts/selected-presentation.pdf</code> [Upload PDF]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">External Repos / Demos</div>
+                <div class="evidence-val"><a href="https://github.com/victorchun" target="_blank" rel="noopener noreferrer">github.com/victorchun</a></div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-6" aria-expanded="false">
+              <span>Reflection on Artifact 06 (5 Required Prompts)</span>
+              <span class="toggle-label">Read 5-Part Reflection ▼</span>
+            </button>
+            <div id="ref-6" class="reflection-body">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">
+                    Completed foundational AWS cloud configuration labs (IAM, VPC, EC2) and modular C++ system design to
+                    strengthen practical infrastructure and programming fluency alongside SCST1133.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">
+                    Applied least-privilege security (IAM groups), network segmentation (public vs. private VPC subnets,
+                    NAT gateways, security groups), and modular input validation.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">
+                    Understanding how CIDR blocks reserve five AWS IP addresses per subnet (251 usable IPs in a /24 subnet)
+                    and how route tables isolate private resources required careful verification during lab execution.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLOs</div>
+                  <p class="reflection-a">
+                    Bridges CLO1 (cloud &amp; networking fundamentals in data-driven systems) with the security and
+                    infrastructure undercurrents of CLO2.
+                  </p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">
+                    Extend these cloud labs into an end-to-end mini data pipeline using S3 storage, IAM policies, and
+                    automated ingestion scripts in Semester 2.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION E: COURSE LEARNING SUMMARY
+         ==================================================================== -->
+    <section id="summary" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section E · Synthesis &amp; Growth</span>
+          <h2 class="section-title">Course Learning Summary</h2>
+          <p class="section-lead">
+            Synthesising what I learned across SCST1133, how my perspective on Data Engineering evolved,
+            and the concrete capabilities I plan to build next.
+          </p>
+        </div>
+
+        <div class="summary-grid">
+          <div class="summary-card">
+            <h3>1. Knowledge &amp; Skills Gained</h3>
+            <p>
+              Through SCST1133, I built a structured foundation across computing systems, data engineering roles,
+              the five-stage Data Engineering Lifecycle, and its six undercurrents (security, data management,
+              DataOps, data architecture, orchestration, and software engineering). Practically, I strengthened
+              collaborative technical communication, static web publishing via GitHub Pages, and structured critical reflection.
+            </p>
+          </div>
+
+          <div class="summary-card">
+            <h3>2. Shift in Understanding Data Engineering</h3>
+            <p>
+              Before this course, I viewed data work mainly as writing standalone code or training models.
+              Analysing real platforms like Waze and studying the ecosystem shifted my view: reliable AI and analytics
+              depend heavily on upstream engineering decisions—clean data generation, resilient storage, governance,
+              and ethical accountability—long before any model runs.
+            </p>
+          </div>
+
+          <div class="summary-card">
+            <h3>3. Future Areas for Development</h3>
+            <p>
+              Moving forward toward my goal of AI and Data Engineering research, I plan to deepen my skills in
+              SQL and Python data pipelines, complete AWS Academy Cloud Foundations, practice hands-on data
+              governance and quality testing, and keep updating this e-portfolio as a living record of my UTM degree.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION F: SOURCES AND ACKNOWLEDGEMENTS
+         ==================================================================== -->
+    <section id="sources" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Section F · Academic Integrity &amp; Attribution</span>
+          <h2 class="section-title">Sources and Acknowledgements</h2>
+          <p class="section-lead">
+            Transparent attribution of course materials, institutional branding, external references, and digital/AI tools
+            used during the preparation of this e-portfolio.
+          </p>
+        </div>
+
+        <div class="sources-grid">
+          <div class="card">
+            <h3 class="card-title">Material &amp; Reference Attributions</h3>
+            <table class="source-table">
+              <thead>
+                <tr>
+                  <th>Material / Asset</th>
+                  <th>Source &amp; Usage Note</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Course Framework &amp; Rubric</strong></td>
+                  <td>
+                    SCST1133 Data Engineering Ecosystem E-Portfolio Assessment Guide, Dr. Mohd Shahizan Othman,
+                    Faculty of Computing, UTM (2026/2027).
+                    <a href="https://drshahizan.github.io/scst1133/assessments/eportfolio.html" target="_blank" rel="noopener noreferrer">Official Assessment Page</a>.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>UTM FC Logo</strong></td>
+                  <td>
+                    Official Faculty of Computing, Universiti Teknologi Malaysia logo — displayed unmodified without
+                    altering original proportions or colors once added to <code>images/utm-fc-logo.png</code>.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Waze Case Study (Group S04-G5)</strong></td>
+                  <td>
+                    Group S04-G5 collaborative presentation materials and publicly documented Waze navigation features
+                    used for Topic 03 Lifecycle analysis.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>AWS Academy Labs</strong></td>
+                  <td>
+                    AWS Academy Cloud Foundations courseware and Vocareum lab exercises (IAM, VPC Networking, EC2).
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Additional Artifact Sources</strong></td>
+                  <td>
+                    [Add exact citations for your Industry Talk, Industry Visit, Figma assets, and Data Acquisition dataset here.]
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="ai-disclosure-box">
+            <h3>Digital &amp; AI Tools Disclosure</h3>
+            <p>
+              In accordance with SCST1133 academic integrity requirements, the following digital and AI tools were used
+              in creating this initial e-portfolio version:
+            </p>
+            <ul>
+              <li><strong>Static Web Stack:</strong> Built with standard HTML5, CSS3, and vanilla JavaScript for public hosting on GitHub Pages.</li>
+              <li><strong>AI Assistance (Gemini):</strong> Used to scaffold the initial responsive HTML/CSS/JavaScript layout, align sections strictly to the SCST1133 rubric, and structure the five-point reflection prompts.</li>
+              <li><strong>Student Authorship &amp; Verification:</strong> All personal profile details, coursework records, final reflections, media uploads, and external links are reviewed, edited, and verified by Chun Wai Xiang prior to final submission.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer><p>© 2026 Your Name</p></footer>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Chun Wai Xiang</strong> · SCST1133 Data Engineering Ecosystem (Sec 04 · 2026/2027) · Faculty of Computing, UTM
+      </div>
+      <div>
+        <button type="button" class="btn btn-ghost" data-open-checklist>Open Pre-Submission &amp; Rubric Check</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       MODAL: PRE-SUBMISSION SELF-CHECK & OFFICIAL 100-MARK RUBRIC
+       ==================================================================== -->
+  <div id="checklist-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="checklist-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="checklist-modal-title">SCST1133 Pre-Submission Checklist &amp; Rubric</h2>
+        <button type="button" id="close-checklist-modal" class="btn btn-ghost" aria-label="Close modal">Close ✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div id="checklist-progress-text" style="font-size: 0.86rem; font-weight: 700; color: var(--utm-maroon);">
+          0 of 6 pre-submission checks completed
+        </div>
+        <div class="progress-bar-wrap">
+          <div id="checklist-progress-bar" class="progress-bar-fill"></div>
+        </div>
+
+        <div class="checklist-items">
+          <label class="checklist-item">
+            <input type="checkbox" id="chk-1" class="submission-check">
+            <span>Public portfolio URL opens directly without requesting access or permissions.</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" id="chk-2" class="submission-check">
+            <span>Public portfolio link registered via <strong>SCST1133 Student Information → Update Profile</strong>.</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" id="chk-3" class="submission-check">
+            <span>All selected artifacts are clearly labelled and linked to SCST1133 course learning &amp; CLOs.</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" id="chk-4" class="submission-check">
+            <span>Every major artifact includes a 5-part reflection explaining learning, challenges, and improvements.</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" id="chk-5" class="submission-check">
+            <span>Sources and AI/digital tools are acknowledged, official UTM FC logo is unmodified, and private info is removed.</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" id="chk-6" class="submission-check">
+            <span>Final portfolio URL submitted via <strong>Website Class</strong> before the announced deadline.</span>
+          </label>
+        </div>
+
+        <h3 style="margin: 0 0 10px; font-size: 0.98rem;">Official Assessment Rubric (100 Marks → 10% Course Weight)</h3>
+        <table class="source-table">
+          <thead>
+            <tr>
+              <th>Criterion</th>
+              <th>Weight</th>
+              <th>Target Standard</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Course evidence &amp; completeness</td>
+              <td><strong>25</strong></td>
+              <td>Substantive, clearly explained artifacts covering the full journey.</td>
+            </tr>
+            <tr>
+              <td>Reflection &amp; analysis</td>
+              <td><strong>25</strong></td>
+              <td>Explains learning, decisions, challenges, and concrete improvements.</td>
+            </tr>
+            <tr>
+              <td>Understanding &amp; CLO alignment</td>
+              <td><strong>20</strong></td>
+              <td>Accurate DE concepts explicitly connected to CLO1, CLO2, and CLO3.</td>
+            </tr>
+            <tr>
+              <td>Organisation &amp; navigation</td>
+              <td><strong>10</strong></td>
+              <td>Easy to navigate, all links valid, logical content flow.</td>
+            </tr>
+            <tr>
+              <td>Visual &amp; communication quality</td>
+              <td><strong>10</strong></td>
+              <td>Readable, consistent, professional academic portfolio design.</td>
+            </tr>
+            <tr>
+              <td>Professionalism &amp; academic integrity</td>
+              <td><strong>10</strong></td>
+              <td>Original work, proper source/AI disclosure, strict privacy protection.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
