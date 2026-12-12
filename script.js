@@ -77,7 +77,7 @@
     btn.setAttribute("aria-expanded", String(open));
     const chevron = btn.querySelector(".toggle-label");
     if (chevron) {
-      chevron.textContent = open ? "Hide Reflection ▲" : "Read 5-Part Reflection ▼";
+      chevron.textContent = open ? "▲" : "▼";
     }
   }
 
