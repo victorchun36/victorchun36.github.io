@@ -170,13 +170,16 @@ a:hover {
   display: block;
 }
 
-[data-theme="dark"] .header-logo {
-  background: rgba(255, 255, 255, 0.95);
-  padding: 4px 10px;
+.header-logo .logo-dark {
+  display: none;
 }
 
-[data-theme="dark"] .header-logo img {
-  height: 30px;
+[data-theme="dark"] .header-logo .logo-light {
+  display: none;
+}
+
+[data-theme="dark"] .header-logo .logo-dark {
+  display: block;
 }
 
 .header-controls {
@@ -600,12 +603,6 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: var(--radius-sm);
-}
-
-[data-theme="dark"] .edu-logo {
-  background: rgba(255, 255, 255, 0.94);
-  padding: 3px;
 }
 
 .nowrap {
@@ -1222,9 +1219,6 @@ a:hover {
   .header-logo img {
     height: 30px;
   }
-  [data-theme="dark"] .header-logo img {
-    height: 26px;
-  }
   .nav-link {
     padding: 6px 9px;
     font-size: 0.84rem;
@@ -1253,9 +1247,6 @@ a:hover {
   }
   .header-logo img {
     height: 28px;
-  }
-  [data-theme="dark"] .header-logo img {
-    height: 24px;
   }
   .nav-links {
     display: none;
