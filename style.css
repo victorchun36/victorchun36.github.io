@@ -919,18 +919,71 @@ a:hover {
 .site-footer {
   background: var(--surface);
   border-top: 1px solid var(--border);
-  padding: 28px 0;
+  padding: 40px 0 32px;
   font-size: 0.85rem;
   color: var(--text-muted);
 }
 
 .footer-inner {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
   text-align: center;
-  gap: 12px;
+  gap: 18px;
+}
+
+.footer-thanks {
+  max-width: 620px;
+}
+
+.footer-thanks h2 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--utm-maroon);
+}
+
+.footer-thanks p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.footer-contact-link:hover {
+  border-color: var(--utm-maroon);
+  color: var(--utm-maroon);
+  background: var(--utm-maroon-soft);
+  text-decoration: none;
+}
+
+.footer-meta {
+  width: 100%;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text-muted);
 }
 
 /* ---------- Modal: Pre-Submission & Rubric ---------- */
