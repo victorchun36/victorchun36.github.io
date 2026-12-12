@@ -85,7 +85,7 @@ a:hover {
 .header-inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 16px;
   min-height: 68px;
 }
@@ -265,7 +265,7 @@ a:hover {
 }
 
 .section-title {
-  margin: 0 0 8px;
+  margin: 0;
   font-size: 1.75rem;
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -375,7 +375,7 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 16px;
+  margin-bottom: 0;
 }
 
 .privacy-note {
@@ -1064,6 +1064,9 @@ a:hover {
 }
 
 @media (max-width: 720px) {
+  .header-inner {
+    justify-content: flex-end;
+  }
   .nav-links {
     display: none;
   }
