@@ -500,6 +500,34 @@ a:hover {
   margin-bottom: 0;
 }
 
+.edu-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.edu-logo {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edu-logo img {
+  max-width: 44px;
+  max-height: 44px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.edu-content {
+  min-width: 0;
+}
+
 .timeline-title {
   font-weight: 700;
   font-size: 0.93rem;
