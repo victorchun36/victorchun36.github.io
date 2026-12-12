@@ -41,28 +41,18 @@
   window.addEventListener("scroll", updateActiveNav, { passive: true });
   updateActiveNav();
 
-  // 3. Selected Work Category & CLO Filters
-  let activeCategory = "all";
-  let activeClo = "all";
+  // 3. Selected Work Category Tabs
   const categoryBtns = document.querySelectorAll("[data-artifact-category]");
-  const cloBtns = document.querySelectorAll("[data-artifact-clo]");
   const artifactCards = document.querySelectorAll(".artifact-card");
-  const artifactCountEl = document.getElementById("artifact-visible-count");
+  let activeCategory = categoryBtns[0]
+    ? categoryBtns[0].getAttribute("data-artifact-category")
+    : "lifecycle-video";
 
-  function applyArtifactFilters() {
-    let visible = 0;
+  function applyArtifactFilter() {
     artifactCards.forEach((card) => {
       const cat = card.getAttribute("data-category");
-      const clos = (card.getAttribute("data-clos") || "").split(",");
-      const matchCat = activeCategory === "all" || cat === activeCategory;
-      const matchClo = activeClo === "all" || clos.includes(activeClo);
-      const show = matchCat && matchClo;
-      card.classList.toggle("hidden", !show);
-      if (show) visible += 1;
+      card.classList.toggle("hidden", cat !== activeCategory);
     });
-    if (artifactCountEl) {
-      artifactCountEl.textContent = `Showing ${visible} of ${artifactCards.length} required artifacts`;
-    }
   }
 
   categoryBtns.forEach((btn) => {
@@ -70,22 +60,14 @@
       activeCategory = btn.getAttribute("data-artifact-category");
       categoryBtns.forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
-      applyArtifactFilters();
+      applyArtifactFilter();
     });
   });
 
-  cloBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      activeClo = btn.getAttribute("data-artifact-clo");
-      cloBtns.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      applyArtifactFilters();
-    });
-  });
+  applyArtifactFilter();
 
-  // 5. Reflection Accordions & Expand/Collapse All
+  // 4. Reflection Accordions
   const reflectionToggles = document.querySelectorAll(".reflection-toggle");
-  const toggleAllBtn = document.getElementById("toggle-all-reflections");
 
   function setReflectionState(btn, open) {
     const targetId = btn.getAttribute("data-target");
@@ -105,16 +87,4 @@
       setReflectionState(btn, !isOpen);
     });
   });
-
-  if (toggleAllBtn) {
-    toggleAllBtn.addEventListener("click", () => {
-      const anyClosed = Array.from(reflectionToggles).some(
-        (b) => b.getAttribute("aria-expanded") !== "true"
-      );
-      reflectionToggles.forEach((btn) => setReflectionState(btn, anyClosed));
-      toggleAllBtn.textContent = anyClosed
-        ? "Collapse All Reflections"
-        : "Expand All Reflections";
-    });
-  }
 })();
