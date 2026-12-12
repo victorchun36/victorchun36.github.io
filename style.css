@@ -298,7 +298,7 @@ a:hover {
   width: 88px;
   height: 88px;
   min-width: 88px;
-  border-radius: 16px;
+  border-radius: 50%;
   background: #ffffff;
   color: #ffffff;
   display: flex;
