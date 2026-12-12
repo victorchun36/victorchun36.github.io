@@ -5,23 +5,40 @@
    ========================================================================== */
 
 :root {
-  --bg: #f8fafc;
+  color-scheme: light;
+  --bg: #f6f8fc;
   --surface: #ffffff;
-  --surface-muted: #f1f5f9;
+  --surface-muted: #f0f4f9;
   --text: #0f172a;
   --text-secondary: #475569;
   --text-muted: #64748b;
-  --border: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --utm-maroon: #7a1c3a;
-  --utm-maroon-dark: #5c132b;
-  --utm-maroon-soft: #fdf2f5;
+  --border: #dce4ef;
+  --border-strong: #c4d1e2;
+  --primary: #1b365d;
+  --primary-dark: #122643;
+  --primary-solid: #1b365d;
+  --primary-solid-hover: #122643;
+  --primary-soft: #eaf1fa;
+  --primary-hover-soft: #dce8f6;
+  --primary-border: #bfd3ec;
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --hero-top: #ffffff;
+  --reflection-bg: #f8fbff;
   --teal: #0f766e;
   --teal-soft: #f0fdfa;
+  --teal-border: #99f6e4;
   --indigo: #3730a3;
   --indigo-soft: #eef2ff;
+  --indigo-border: #c7d2fe;
   --amber: #b45309;
   --amber-soft: #fffbeb;
+  --amber-border: #fde68a;
+  --ready-bg: #ecfdf5;
+  --ready-text: #047857;
+  --ready-border: #a7f3d0;
+  --draft-bg: #f8fafc;
+  --draft-text: #475569;
+  --draft-border: #cbd5e1;
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
@@ -29,6 +46,46 @@
   --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
   --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.14);
   --max-width: 1120px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1322;
+  --surface: #111d33;
+  --surface-muted: #182844;
+  --text: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border: #243754;
+  --border-strong: #334c72;
+  --primary: #7eb6ff;
+  --primary-dark: #a6cdff;
+  --primary-solid: #234b82;
+  --primary-solid-hover: #2d5d9e;
+  --primary-soft: rgba(126, 182, 255, 0.14);
+  --primary-hover-soft: rgba(126, 182, 255, 0.22);
+  --primary-border: rgba(126, 182, 255, 0.3);
+  --header-bg: rgba(11, 19, 34, 0.88);
+  --hero-top: #0f1b30;
+  --reflection-bg: #0e182b;
+  --teal: #5eead4;
+  --teal-soft: rgba(20, 184, 166, 0.16);
+  --teal-border: rgba(45, 212, 191, 0.32);
+  --indigo: #a5b4fc;
+  --indigo-soft: rgba(99, 102, 241, 0.18);
+  --indigo-border: rgba(129, 140, 248, 0.35);
+  --amber: #fcd34d;
+  --amber-soft: rgba(245, 158, 11, 0.16);
+  --amber-border: rgba(251, 191, 36, 0.32);
+  --ready-bg: rgba(16, 185, 129, 0.16);
+  --ready-text: #6ee7b7;
+  --ready-border: rgba(52, 211, 153, 0.32);
+  --draft-bg: #182844;
+  --draft-text: #cbd5e1;
+  --draft-border: #334c72;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.5);
 }
 
 *,
@@ -49,6 +106,7 @@ body {
   color: var(--text);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 img {
@@ -57,7 +115,7 @@ img {
 }
 
 a {
-  color: var(--utm-maroon);
+  color: var(--primary);
   text-decoration: none;
 }
 
@@ -77,17 +135,60 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--header-bg);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .header-inner {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px;
   min-height: 68px;
+}
+
+.header-controls {
+  position: absolute;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.theme-toggle {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
 }
 
 .brand {
@@ -109,7 +210,7 @@ a:hover {
   width: 34px;
   height: 34px;
   border-radius: 9px;
-  background: var(--utm-maroon);
+  background: var(--primary-solid);
   color: #ffffff;
   display: inline-flex;
   align-items: center;
@@ -147,8 +248,8 @@ a:hover {
 }
 
 .nav-link.active {
-  background-color: var(--utm-maroon-soft);
-  color: var(--utm-maroon);
+  background-color: var(--primary-soft);
+  color: var(--primary);
   font-weight: 600;
 }
 
@@ -175,12 +276,12 @@ a:hover {
 }
 
 .btn-primary {
-  background-color: var(--utm-maroon);
+  background-color: var(--primary-solid);
   color: #ffffff;
 }
 
 .btn-primary:hover {
-  background-color: var(--utm-maroon-dark);
+  background-color: var(--primary-solid-hover);
   text-decoration: none;
 }
 
@@ -207,8 +308,8 @@ a:hover {
 }
 
 .checklist-badge {
-  background: var(--utm-maroon-soft);
-  color: var(--utm-maroon);
+  background: var(--primary-soft);
+  color: var(--primary);
   padding: 2px 7px;
   border-radius: 999px;
   font-size: 0.74rem;
@@ -272,7 +373,7 @@ a:hover {
 /* ---------- Section A: Hero & Profile ---------- */
 .hero-section {
   padding-top: 40px;
-  background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+  background: linear-gradient(180deg, var(--hero-top) 0%, var(--bg) 100%);
 }
 
 .hero-card {
@@ -302,7 +403,7 @@ a:hover {
   height: 240px;
   min-width: 240px;
   border-radius: 50%;
-  background: #ffffff;
+  background: var(--surface);
   color: #ffffff;
   display: flex;
   flex-direction: column;
@@ -336,8 +437,8 @@ a:hover {
   gap: 6px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--utm-maroon-soft);
-  color: var(--utm-maroon);
+  background: var(--primary-soft);
+  color: var(--primary);
   font-size: 0.78rem;
   font-weight: 600;
   margin-bottom: 8px;
@@ -378,7 +479,7 @@ a:hover {
   font-size: 0.8rem;
   color: var(--teal);
   background: var(--teal-soft);
-  border: 1px solid #ccfbf1;
+  border: 1px solid var(--teal-border);
   padding: 5px 10px;
   border-radius: var(--radius-sm);
 }
@@ -448,7 +549,7 @@ a:hover {
 
 .timeline-item {
   padding-left: 14px;
-  border-left: 2px solid var(--utm-maroon);
+  border-left: 2px solid var(--primary);
   margin-bottom: 14px;
 }
 
@@ -470,6 +571,12 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
+  border-radius: var(--radius-sm);
+}
+
+[data-theme="dark"] .edu-logo {
+  background: rgba(255, 255, 255, 0.94);
+  padding: 3px;
 }
 
 .nowrap {
@@ -526,31 +633,31 @@ a:hover {
 .tag-clo1 {
   background: var(--indigo-soft);
   color: var(--indigo);
-  border-color: #c7d2fe;
+  border-color: var(--indigo-border);
 }
 
 .tag-clo2 {
   background: var(--teal-soft);
   color: var(--teal);
-  border-color: #99f6e4;
+  border-color: var(--teal-border);
 }
 
 .tag-clo3 {
   background: var(--amber-soft);
   color: var(--amber);
-  border-color: #fde68a;
+  border-color: var(--amber-border);
 }
 
 .tag-status-ready {
-  background: #ecfdf5;
-  color: #047857;
-  border-color: #a7f3d0;
+  background: var(--ready-bg);
+  color: var(--ready-text);
+  border-color: var(--ready-border);
 }
 
 .tag-status-draft {
-  background: #f8fafc;
-  color: #475569;
-  border-color: #cbd5e1;
+  background: var(--draft-bg);
+  color: var(--draft-text);
+  border-color: var(--draft-border);
 }
 
 /* ---------- Section B: Learning Journey ---------- */
@@ -583,13 +690,13 @@ a:hover {
 }
 
 .filter-pill:hover {
-  border-color: var(--utm-maroon);
-  color: var(--utm-maroon);
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .filter-pill.active {
-  background: var(--utm-maroon);
-  border-color: var(--utm-maroon);
+  background: var(--primary-solid);
+  border-color: var(--primary-solid);
   color: #ffffff;
 }
 
@@ -625,7 +732,7 @@ a:hover {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.78rem;
   font-weight: 700;
-  color: var(--utm-maroon);
+  color: var(--primary);
 }
 
 .journey-card h3 {
@@ -764,18 +871,19 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   padding: 11px 14px;
-  background: var(--utm-maroon-soft);
-  color: var(--utm-maroon);
-  border: 1px solid #f3d0dc;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border: 1px solid var(--primary-border);
   border-radius: var(--radius-sm);
   font-size: 0.87rem;
   font-weight: 700;
   cursor: pointer;
   font-family: inherit;
+  transition: background-color 0.15s ease;
 }
 
 .reflection-toggle:hover {
-  background: #fae5ec;
+  background: var(--primary-hover-soft);
 }
 
 .reflection-body {
@@ -783,7 +891,7 @@ a:hover {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 18px;
-  background: #fcfdff;
+  background: var(--reflection-bg);
   display: none;
 }
 
@@ -811,7 +919,7 @@ a:hover {
 .reflection-q {
   font-size: 0.77rem;
   font-weight: 700;
-  color: var(--utm-maroon);
+  color: var(--primary);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin-bottom: 5px;
@@ -842,7 +950,7 @@ a:hover {
   margin: 0 0 10px;
   font-size: 1.04rem;
   font-weight: 700;
-  color: var(--utm-maroon);
+  color: var(--primary);
 }
 
 .summary-card p,
@@ -891,7 +999,7 @@ a:hover {
 .ai-disclosure-box {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--utm-maroon);
+  border-left: 4px solid var(--primary);
   border-radius: var(--radius-md);
   padding: 22px;
 }
@@ -940,7 +1048,7 @@ a:hover {
   margin: 0 0 8px;
   font-size: 1.15rem;
   font-weight: 700;
-  color: var(--utm-maroon);
+  color: var(--primary);
 }
 
 .footer-thanks p {
@@ -979,9 +1087,9 @@ a:hover {
 }
 
 .footer-contact-link:hover {
-  border-color: var(--utm-maroon);
-  color: var(--utm-maroon);
-  background: var(--utm-maroon-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--primary-soft);
   text-decoration: none;
 }
 
@@ -1051,7 +1159,7 @@ a:hover {
 
 .progress-bar-fill {
   height: 100%;
-  background: var(--utm-maroon);
+  background: var(--primary-solid);
   width: 0%;
   transition: width 0.2s ease;
 }
@@ -1076,14 +1184,14 @@ a:hover {
 
 .checklist-item input {
   margin-top: 3px;
-  accent-color: var(--utm-maroon);
+  accent-color: var(--primary);
   width: 16px;
   height: 16px;
 }
 
 .checklist-item.checked {
-  background: #f0fdf4;
-  border-color: #bbf7d0;
+  background: var(--ready-bg);
+  border-color: var(--ready-border);
   color: var(--text);
 }
 
@@ -1133,6 +1241,9 @@ a:hover {
 @media (max-width: 720px) {
   .header-inner {
     justify-content: flex-end;
+  }
+  .header-controls {
+    position: static;
   }
   .nav-links {
     display: none;

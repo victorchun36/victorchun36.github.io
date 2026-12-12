@@ -3,6 +3,36 @@
    ========================================================================== */
 
 (function () {
+  // 0. Dark / Light Theme Toggle
+  const themeToggleBtn = document.getElementById("theme-toggle");
+
+  function syncThemeButton() {
+    if (!themeToggleBtn) return;
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    themeToggleBtn.setAttribute("aria-pressed", String(isDark));
+    themeToggleBtn.setAttribute(
+      "aria-label",
+      isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
+  }
+
+  if (themeToggleBtn) {
+    syncThemeButton();
+    themeToggleBtn.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const nextTheme = isDark ? "light" : "dark";
+      if (nextTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      } else {
+        document.documentElement.removeAttribute("data-theme");
+      }
+      try {
+        localStorage.setItem("theme", nextTheme);
+      } catch (e) {}
+      syncThemeButton();
+    });
+  }
+
   // 1. Mobile Navigation Toggle
   const mobileBtn = document.getElementById("mobile-menu-btn");
   const mobileNav = document.getElementById("mobile-nav");
