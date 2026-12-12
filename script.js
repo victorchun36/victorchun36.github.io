@@ -41,23 +41,7 @@
   window.addEventListener("scroll", updateActiveNav, { passive: true });
   updateActiveNav();
 
-  // 3. Learning Journey CLO Filter
-  const journeyFilterBtns = document.querySelectorAll("[data-journey-filter]");
-  const journeyCards = document.querySelectorAll(".journey-card");
-  journeyFilterBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const filter = btn.getAttribute("data-journey-filter");
-      journeyFilterBtns.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      journeyCards.forEach((card) => {
-        const clos = (card.getAttribute("data-clos") || "").split(",");
-        const show = filter === "all" || clos.includes(filter);
-        card.classList.toggle("hidden", !show);
-      });
-    });
-  });
-
-  // 4. Selected Work Category & CLO Filters
+  // 3. Selected Work Category & CLO Filters
   let activeCategory = "all";
   let activeClo = "all";
   const categoryBtns = document.querySelectorAll("[data-artifact-category]");

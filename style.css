@@ -594,37 +594,7 @@ a:hover {
   border-color: #cbd5e1;
 }
 
-/* ---------- Section B: CLOs & Learning Journey ---------- */
-.clo-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-.clo-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 18px;
-}
-
-.clo-code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.78rem;
-  font-weight: 700;
-  margin-bottom: 6px;
-  display: inline-block;
-  padding: 3px 8px;
-  border-radius: 6px;
-}
-
-.clo-card p {
-  margin: 0;
-  font-size: 0.87rem;
-  color: var(--text-secondary);
-}
-
+/* ---------- Section B: Learning Journey ---------- */
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -681,7 +651,6 @@ a:hover {
   box-shadow: var(--shadow-sm);
 }
 
-.journey-card.hidden,
 .artifact-card.hidden {
   display: none;
 }
@@ -1085,7 +1054,6 @@ a:hover {
   .sources-grid {
     grid-template-columns: 1fr;
   }
-  .clo-grid,
   .journey-grid,
   .summary-grid,
   .evidence-grid {
@@ -1104,7 +1072,6 @@ a:hover {
     display: inline-flex;
   }
   .profile-grid,
-  .clo-grid,
   .journey-grid,
   .summary-grid,
   .evidence-grid,
