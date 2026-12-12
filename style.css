@@ -845,10 +845,18 @@ a:hover {
   color: var(--utm-maroon);
 }
 
-.summary-card p {
+.summary-card p,
+.summary-card li {
   margin: 0;
   font-size: 0.9rem;
   color: var(--text-secondary);
+}
+
+.summary-card ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
 }
 
 /* ---------- Section F: Sources & AI Disclosure ---------- */
@@ -901,8 +909,10 @@ a:hover {
 }
 
 .ai-disclosure-box ul {
-  margin: 10px 0 0;
+  margin: 8px 0 0;
   padding-left: 18px;
+  display: grid;
+  gap: 8px;
 }
 
 /* ---------- Footer ---------- */
