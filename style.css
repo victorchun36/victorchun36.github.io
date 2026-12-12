@@ -1,6 +1,6 @@
 /* ==========================================================================
    SCST1133 Data Engineering Ecosystem — E-Portfolio Stylesheet
-   Author: Chun Wai Xiang (victorchun)
+   Author: Chun Wai Xiang (victorchun36)
    Course: SCST1133 (Section 04), Semester 1, Session 2026/2027, UTM
    ========================================================================== */
 
@@ -309,19 +309,24 @@ a:hover {
   height: 88px;
   min-width: 88px;
   border-radius: 16px;
-  background: linear-gradient(135deg, var(--utm-maroon) 0%, #3b0d20 100%);
+  background: #ffffff;
   color: #ffffff;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-weight: 800;
-  font-size: 1.75rem;
-  letter-spacing: 0.02em;
-  border: 2px solid #ffffff;
+  border: 2px solid var(--border);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
   position: relative;
+}
+
+.avatar-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
 }
 
 .avatar-hint {
@@ -398,11 +403,11 @@ a:hover {
 
 .fc-logo-box {
   background: #ffffff;
-  border: 1.5px dashed var(--border-strong);
+  border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 18px 14px;
+  padding: 14px 16px;
   text-align: center;
-  min-height: 108px;
+  min-height: 92px;
   display: flex;
   flex-direction: column;
   align-items: center;

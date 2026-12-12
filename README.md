@@ -2,15 +2,15 @@
 
 Public academic e-portfolio for **SCST1133 Data Engineering Ecosystem** (Section 04, Semester 1, Session 2026/2027), Faculty of Computing, Universiti Teknologi Malaysia (UTM).
 
-- **Author:** Chun Wai Xiang (`@victorchun`)
+- **Author:** Chun Wai Xiang (`@victorchun36`)
 - **Programme:** Bachelor of Computer Science (Data Engineering), UTM
 - **Lecturer:** Dr. Mohd Shahizan Othman
-- **Live Site (after GitHub Pages deploy):** `https://victorchun.github.io/scst1133-eportfolio/`
+- **Live Site (after GitHub Pages deploy):** `https://victorchun36.github.io/`
 
 ## Repository Structure
 
 ```text
-scst1133-eportfolio/
+victorchun36.github.io/
 ├── index.html          # Main e-portfolio page (Sections A–F + Submission Checklist)
 ├── style.css           # Responsive stylesheet
 ├── script.js           # Filtering, reflection accordions, scroll-spy & checklist state
@@ -21,7 +21,7 @@ scst1133-eportfolio/
 
 ## Quick Deployment to GitHub Pages
 
-1. Create a **Public** repository named `scst1133-eportfolio` on GitHub.
+1. Create a **Public** repository named `victorchun36.github.io` on GitHub.
 2. Upload all files in this folder to the `main` branch (ensuring `index.html` is at the repository root).
 3. Add your real media files into `images/` and `artifacts/` (use lowercase, no spaces, case-sensitive paths):
    - `images/utm-fc-logo.png` — Official UTM Faculty of Computing logo (**do not alter proportions or colors**), then uncomment the `<img>` tag in `index.html`.
