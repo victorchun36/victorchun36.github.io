@@ -731,6 +731,40 @@ a:hover {
   margin-bottom: 16px;
 }
 
+.artifact-media-layout {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 16px;
+}
+
+.poster-preview {
+  display: block;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  background: var(--surface-muted);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.poster-preview:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.poster-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.evidence-stack {
+  display: grid;
+  gap: 12px;
+}
+
 .evidence-box {
   background: var(--surface-muted);
   border: 1px solid var(--border);
@@ -1063,8 +1097,12 @@ a:hover {
   .journey-grid,
   .summary-grid,
   .evidence-grid,
+  .artifact-media-layout,
   .reflection-grid {
     grid-template-columns: 1fr;
+  }
+  .poster-preview {
+    max-width: 240px;
   }
   .hero-card {
     padding: 22px;
