@@ -458,7 +458,7 @@ a:hover {
 
 .edu-item {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 14px;
 }
 
@@ -466,9 +466,14 @@ a:hover {
   width: 44px;
   height: 44px;
   min-width: 44px;
+  margin-top: 2px;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.nowrap {
+  white-space: nowrap;
 }
 
 .edu-logo img {
