@@ -320,130 +320,113 @@
         <!-- Category Tabs -->
         <div class="filter-bar">
           <div class="filter-pills" role="group" aria-label="Select artifact category">
-            <button type="button" class="filter-pill active" data-artifact-category="lifecycle-video">Lifecycle Video</button>
-            <button type="button" class="filter-pill" data-artifact-category="design-thinking">Design Thinking &amp; Figma</button>
-            <button type="button" class="filter-pill" data-artifact-category="industry-talk">Industry Talk</button>
+            <button type="button" class="filter-pill active" data-artifact-category="industry-talk-1">Industry Talk 1</button>
+            <button type="button" class="filter-pill" data-artifact-category="industry-talk-2">Industry Talk 2</button>
+            <button type="button" class="filter-pill" data-artifact-category="industry-talk-3">Industry Talk 3</button>
             <button type="button" class="filter-pill" data-artifact-category="industry-visit">Industry Visit</button>
+            <button type="button" class="filter-pill" data-artifact-category="lifecycle-video">Lifecycle Video</button>
+            <button type="button" class="filter-pill" data-artifact-category="design-thinking">Design Thinking &amp; Figma</button>
             <button type="button" class="filter-pill" data-artifact-category="data-acquisition">Data Acquisition</button>
             <button type="button" class="filter-pill" data-artifact-category="other-evidence">Other Evidence</button>
           </div>
         </div>
 
         <div class="artifacts-list">
-          <!-- ARTIFACT 1: Data Engineering Lifecycle Video (Grounded in real coursework) -->
-          <article class="artifact-card" data-category="lifecycle-video" data-clos="CLO2">
+          <!-- ARTIFACT 1: Industry Talk 1 -->
+          <article class="artifact-card" data-category="industry-talk-1" data-clos="CLO1">
             <div class="artifact-header">
               <div>
-                <div class="artifact-meta">Artifact 01 · Topic 03 · Group S04-G5 · Uploaded 30 Nov 2026</div>
-                <h3 class="artifact-title">Data Engineering Lifecycle Video — Waze Case Study</h3>
+                <div class="artifact-meta">Artifact 01 · Industry Engagement · [Insert Talk 1 Date &amp; Speaker]</div>
+                <h3 class="artifact-title">Industry Talk 1 — Poster, Report &amp; Key Takeaways</h3>
               </div>
               <div class="artifact-badges">
-                <span class="tag tag-clo2">CLO2 · CONSTRUCT</span>
-                
-              </div>
-            </div>
-
-            <p class="artifact-desc">
-              Four-member group video presentation analysing how <strong>Waze</strong> implements the Data Engineering
-              Lifecycle and its six undercurrents in a real-time navigation platform. As <strong>Member 1</strong>,
-              I presented the Introduction and the <strong>Data Generation</strong> stage across five source systems:
-              Mobile GPS &amp; Sensor Telemetry, Crowdsourced User Reports, Waze Map Editor, Partner &amp; Municipal Feeds,
-              and App &amp; Backend Operational Logs.
-            </p>
-
-            <div class="evidence-grid">
-              <div class="evidence-box">
-                <div class="evidence-label">Video Link (YouTube)</div>
-                <div class="evidence-val">[Insert YouTube URL of Group S04-G5 Video]</div>
-              </div>
-              <div class="evidence-box">
-                <div class="evidence-label">Storyboard / Slides</div>
-                <div class="evidence-val"><a href="artifacts/waze-lifecycle-slides.pdf" target="_blank" rel="noopener noreferrer">View / Download Waze Slides (PDF)</a></div>
-              </div>
-              <div class="evidence-box">
-                <div class="evidence-label">My Specific Role</div>
-                <div class="evidence-val">Member 1 · Introduction &amp; 5-Source Data Generation Analysis</div>
-              </div>
-            </div>
-
-            <button type="button" class="reflection-toggle" data-target="ref-1" aria-expanded="true">
-              <span>Reflection on Artifact 01 (5 Required Prompts)</span>
-              <span class="toggle-label">Hide Reflection ▲</span>
-            </button>
-            <div id="ref-1" class="reflection-body open">
-              <div class="reflection-grid">
-                <div class="reflection-item">
-                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
-                  <p class="reflection-a">
-                    I researched, scripted, and recorded the opening segment of our S04-G5 video to explain how Waze
-                    generates continuous real-world traffic signals before data ever enters ingestion pipelines.
-                  </p>
-                </div>
-                <div class="reflection-item">
-                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
-                  <p class="reflection-a">
-                    Applied the Data Engineering Lifecycle model (focusing on Source Systems &amp; Generation) and mapped
-                    heterogeneous streaming vs. batch sources (GPS telemetry, crowdsourced events, map edits, municipal APIs,
-                    and operational logs) alongside data quality and security undercurrents.
-                  </p>
-                </div>
-                <div class="reflection-item">
-                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
-                  <p class="reflection-a">
-                    Separating "generation" from "ingestion" was initially blurry because mobile clients buffer and transmit
-                    GPS pings rapidly. I resolved this by clearly distinguishing where data is created (sensors, users, editors,
-                    partners) from how it is transported downstream in my teammate's ingestion section.
-                  </p>
-                </div>
-                <div class="reflection-item">
-                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO2</div>
-                  <p class="reflection-a">
-                    Directly demonstrates CLO2 by constructing a coherent, industry-grounded lifecycle breakdown for a
-                    high-volume system rather than treating data sources as an abstract black box.
-                  </p>
-                </div>
-                <div class="reflection-item full-width">
-                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
-                  <p class="reflection-a">
-                    In future iterations, I would include a concise schema diagram comparing the JSON payload structure of
-                    a GPS telemetry ping against a crowdsourced hazard report to make source-system heterogeneity even clearer.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- ARTIFACT 2: Design Thinking & Figma Project -->
-          <article class="artifact-card" data-category="design-thinking" data-clos="CLO3">
-            <div class="artifact-header">
-              <div>
-                <div class="artifact-meta">Artifact 02 · Innovation &amp; Prototyping · [Insert Date / Group]</div>
-                <h3 class="artifact-title">Design Thinking &amp; Figma Prototype Project</h3>
-              </div>
-              <div class="artifact-badges">
-                <span class="tag tag-clo3">CLO3 · DEVELOP</span>
+                <span class="tag tag-clo1">CLO1 · EXPLAIN</span>
                 <span class="tag tag-status-draft">In Progress</span>
               </div>
             </div>
 
             <p class="artifact-desc">
-              Human-centered Design Thinking project (Empathise, Define, Ideate, Prototype, Test) translating a real-world
-              data problem into an interactive <strong>Figma</strong> prototype. [Summarise your problem statement, target
-              users, core ideation choices, and your exact individual contribution here.]
+              Documentation and critical synthesis of SCST1133 Industry Talk 1, examining how industry practitioners
+              architect data systems, collaborate across teams, and address real-world data challenges.
+              [Add speaker name, organisation, talk topic, and core takeaways.]
             </p>
 
             <div class="evidence-grid">
               <div class="evidence-box">
-                <div class="evidence-label">Figma Prototype Link</div>
-                <div class="evidence-val">[Insert Public Figma Prototype URL]</div>
+                <div class="evidence-label">Event Poster / Visual</div>
+                <div class="evidence-val"><code>images/industry-talk-1-poster.png</code> [Upload Image]</div>
               </div>
               <div class="evidence-box">
-                <div class="evidence-label">Screenshots &amp; Report</div>
-                <div class="evidence-val"><code>images/figma-prototype.png</code> · <code>artifacts/design-thinking.pdf</code></div>
+                <div class="evidence-label">Notes / Formal Report</div>
+                <div class="evidence-val"><code>artifacts/industry-talk-1.pdf</code> [Upload PDF]</div>
               </div>
               <div class="evidence-box">
-                <div class="evidence-label">Personal Contribution</div>
-                <div class="evidence-val">[Specify screens designed, user interviews, or data flow mapping]</div>
+                <div class="evidence-label">Industry Connection</div>
+                <div class="evidence-val">[Link speaker insights to SCST1133 Ecosystem &amp; Landscape]</div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-1" aria-expanded="false">
+              <span>Reflection on Artifact 01 (5 Required Prompts)</span>
+              <span class="toggle-label">Read 5-Part Reflection ▼</span>
+            </button>
+            <div id="ref-1" class="reflection-body">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">[State the report/poster summary produced and why capturing practitioner insights mattered.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">[List specific architectures, roles, or industry standards discussed during Talk 1.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">[Note a gap between classroom theory and industry practice that surprised you or required extra research.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO1</div>
+                  <p class="reflection-a">[Explain how Talk 1 strengthened your systems-thinking explanation of IT and data roles.]</p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">[Identify one industry tool, skill, or question you plan to explore further after this talk.]</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ARTIFACT 2: Industry Talk 2 -->
+          <article class="artifact-card" data-category="industry-talk-2" data-clos="CLO1">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 02 · Industry Engagement · [Insert Talk 2 Date &amp; Speaker]</div>
+                <h3 class="artifact-title">Industry Talk 2 — Poster, Report &amp; Key Takeaways</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo1">CLO1 · EXPLAIN</span>
+                <span class="tag tag-status-draft">In Progress</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              Documentation and critical synthesis of SCST1133 Industry Talk 2, examining how industry practitioners
+              architect data systems, collaborate across teams, and address real-world data challenges.
+              [Add speaker name, organisation, talk topic, and core takeaways.]
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">Event Poster / Visual</div>
+                <div class="evidence-val"><code>images/industry-talk-2-poster.png</code> [Upload Image]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Notes / Formal Report</div>
+                <div class="evidence-val"><code>artifacts/industry-talk-2.pdf</code> [Upload PDF]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Industry Connection</div>
+                <div class="evidence-val">[Link speaker insights to SCST1133 Ecosystem &amp; Landscape]</div>
               </div>
             </div>
 
@@ -455,34 +438,34 @@
               <div class="reflection-grid">
                 <div class="reflection-item">
                   <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
-                  <p class="reflection-a">[Describe the problem you framed, the Figma prototype built, and the user need it addresses.]</p>
+                  <p class="reflection-a">[State the report/poster summary produced and why capturing practitioner insights mattered.]</p>
                 </div>
                 <div class="reflection-item">
                   <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
-                  <p class="reflection-a">[Explain how Design Thinking stages, Figma wireframing, and ethical data-flow design were applied.]</p>
+                  <p class="reflection-a">[List specific architectures, roles, or industry standards discussed during Talk 2.]</p>
                 </div>
                 <div class="reflection-item">
                   <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
-                  <p class="reflection-a">[Highlight a key trade-off during ideation or user testing and how your team adapted the prototype.]</p>
+                  <p class="reflection-a">[Note a gap between classroom theory and industry practice that surprised you or required extra research.]</p>
                 </div>
                 <div class="reflection-item">
-                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO3</div>
-                  <p class="reflection-a">[Connect the prototype to CLO3: developing a responsible, ethically aware data ecosystem solution.]</p>
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO1</div>
+                  <p class="reflection-a">[Explain how Talk 2 strengthened your systems-thinking explanation of IT and data roles.]</p>
                 </div>
                 <div class="reflection-item full-width">
                   <div class="reflection-q">5. Concrete Improvement or Next Step</div>
-                  <p class="reflection-a">[State one specific usability, accessibility, or backend data-pipeline enhancement you would build next.]</p>
+                  <p class="reflection-a">[Identify one industry tool, skill, or question you plan to explore further after this talk.]</p>
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- ARTIFACT 3: Industry Talk -->
-          <article class="artifact-card" data-category="industry-talk" data-clos="CLO1">
+          <!-- ARTIFACT 3: Industry Talk 3 -->
+          <article class="artifact-card" data-category="industry-talk-3" data-clos="CLO1">
             <div class="artifact-header">
               <div>
-                <div class="artifact-meta">Artifact 03 · Industry Engagement · [Insert Talk Date &amp; Speaker]</div>
-                <h3 class="artifact-title">Industry Talk — Poster, Report &amp; Key Takeaways</h3>
+                <div class="artifact-meta">Artifact 03 · Industry Engagement · [Insert Talk 3 Date &amp; Speaker]</div>
+                <h3 class="artifact-title">Industry Talk 3 — Poster, Report &amp; Key Takeaways</h3>
               </div>
               <div class="artifact-badges">
                 <span class="tag tag-clo1">CLO1 · EXPLAIN</span>
@@ -491,7 +474,7 @@
             </div>
 
             <p class="artifact-desc">
-              Documentation and critical synthesis of the SCST1133 Industry Talk, examining how industry practitioners
+              Documentation and critical synthesis of SCST1133 Industry Talk 3, examining how industry practitioners
               architect data systems, collaborate across teams, and address real-world data challenges.
               [Add speaker name, organisation, talk topic, and core takeaways.]
             </p>
@@ -499,11 +482,11 @@
             <div class="evidence-grid">
               <div class="evidence-box">
                 <div class="evidence-label">Event Poster / Visual</div>
-                <div class="evidence-val"><code>images/industry-talk-poster.png</code> [Upload Image]</div>
+                <div class="evidence-val"><code>images/industry-talk-3-poster.png</code> [Upload Image]</div>
               </div>
               <div class="evidence-box">
                 <div class="evidence-label">Notes / Formal Report</div>
-                <div class="evidence-val"><code>artifacts/industry-talk.pdf</code> [Upload PDF]</div>
+                <div class="evidence-val"><code>artifacts/industry-talk-3.pdf</code> [Upload PDF]</div>
               </div>
               <div class="evidence-box">
                 <div class="evidence-label">Industry Connection</div>
@@ -523,7 +506,7 @@
                 </div>
                 <div class="reflection-item">
                   <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
-                  <p class="reflection-a">[List specific architectures, roles, or industry standards discussed during the talk.]</p>
+                  <p class="reflection-a">[List specific architectures, roles, or industry standards discussed during Talk 3.]</p>
                 </div>
                 <div class="reflection-item">
                   <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
@@ -531,7 +514,7 @@
                 </div>
                 <div class="reflection-item">
                   <div class="reflection-q">4. How This Demonstrates SCST1133 CLO1</div>
-                  <p class="reflection-a">[Explain how the talk strengthened your systems-thinking explanation of IT and data roles.]</p>
+                  <p class="reflection-a">[Explain how Talk 3 strengthened your systems-thinking explanation of IT and data roles.]</p>
                 </div>
                 <div class="reflection-item full-width">
                   <div class="reflection-q">5. Concrete Improvement or Next Step</div>
@@ -605,11 +588,157 @@
             </div>
           </article>
 
-          <!-- ARTIFACT 5: Data Acquisition Work -->
+          <!-- ARTIFACT 5: Data Engineering Lifecycle Video (Grounded in real coursework) -->
+          <article class="artifact-card" data-category="lifecycle-video" data-clos="CLO2">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 05 · Topic 03 · Group S04-G5 · Uploaded 30 Nov 2026</div>
+                <h3 class="artifact-title">Data Engineering Lifecycle Video — Waze Case Study</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo2">CLO2 · CONSTRUCT</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              Four-member group video presentation analysing how <strong>Waze</strong> implements the Data Engineering
+              Lifecycle and its six undercurrents in a real-time navigation platform. As <strong>Member 1</strong>,
+              I presented the Introduction and the <strong>Data Generation</strong> stage across five source systems:
+              Mobile GPS &amp; Sensor Telemetry, Crowdsourced User Reports, Waze Map Editor, Partner &amp; Municipal Feeds,
+              and App &amp; Backend Operational Logs.
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">Video Link (YouTube)</div>
+                <div class="evidence-val">[Insert YouTube URL of Group S04-G5 Video]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Storyboard / Slides</div>
+                <div class="evidence-val"><a href="artifacts/waze-lifecycle-slides.pdf" target="_blank" rel="noopener noreferrer">View / Download Waze Slides (PDF)</a></div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">My Specific Role</div>
+                <div class="evidence-val">Member 1 · Introduction &amp; 5-Source Data Generation Analysis</div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-5" aria-expanded="true">
+              <span>Reflection on Artifact 05 (5 Required Prompts)</span>
+              <span class="toggle-label">Hide Reflection ▲</span>
+            </button>
+            <div id="ref-5" class="reflection-body open">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">
+                    I researched, scripted, and recorded the opening segment of our S04-G5 video to explain how Waze
+                    generates continuous real-world traffic signals before data ever enters ingestion pipelines.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">
+                    Applied the Data Engineering Lifecycle model (focusing on Source Systems &amp; Generation) and mapped
+                    heterogeneous streaming vs. batch sources (GPS telemetry, crowdsourced events, map edits, municipal APIs,
+                    and operational logs) alongside data quality and security undercurrents.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">
+                    Separating "generation" from "ingestion" was initially blurry because mobile clients buffer and transmit
+                    GPS pings rapidly. I resolved this by clearly distinguishing where data is created (sensors, users, editors,
+                    partners) from how it is transported downstream in my teammate's ingestion section.
+                  </p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO2</div>
+                  <p class="reflection-a">
+                    Directly demonstrates CLO2 by constructing a coherent, industry-grounded lifecycle breakdown for a
+                    high-volume system rather than treating data sources as an abstract black box.
+                  </p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">
+                    In future iterations, I would include a concise schema diagram comparing the JSON payload structure of
+                    a GPS telemetry ping against a crowdsourced hazard report to make source-system heterogeneity even clearer.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ARTIFACT 6: Design Thinking & Figma Project -->
+          <article class="artifact-card" data-category="design-thinking" data-clos="CLO3">
+            <div class="artifact-header">
+              <div>
+                <div class="artifact-meta">Artifact 06 · Innovation &amp; Prototyping · [Insert Date / Group]</div>
+                <h3 class="artifact-title">Design Thinking &amp; Figma Prototype Project</h3>
+              </div>
+              <div class="artifact-badges">
+                <span class="tag tag-clo3">CLO3 · DEVELOP</span>
+                <span class="tag tag-status-draft">In Progress</span>
+              </div>
+            </div>
+
+            <p class="artifact-desc">
+              Human-centered Design Thinking project (Empathise, Define, Ideate, Prototype, Test) translating a real-world
+              data problem into an interactive <strong>Figma</strong> prototype. [Summarise your problem statement, target
+              users, core ideation choices, and your exact individual contribution here.]
+            </p>
+
+            <div class="evidence-grid">
+              <div class="evidence-box">
+                <div class="evidence-label">Figma Prototype Link</div>
+                <div class="evidence-val">[Insert Public Figma Prototype URL]</div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Screenshots &amp; Report</div>
+                <div class="evidence-val"><code>images/figma-prototype.png</code> · <code>artifacts/design-thinking.pdf</code></div>
+              </div>
+              <div class="evidence-box">
+                <div class="evidence-label">Personal Contribution</div>
+                <div class="evidence-val">[Specify screens designed, user interviews, or data flow mapping]</div>
+              </div>
+            </div>
+
+            <button type="button" class="reflection-toggle" data-target="ref-6" aria-expanded="false">
+              <span>Reflection on Artifact 06 (5 Required Prompts)</span>
+              <span class="toggle-label">Read 5-Part Reflection ▼</span>
+            </button>
+            <div id="ref-6" class="reflection-body">
+              <div class="reflection-grid">
+                <div class="reflection-item">
+                  <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
+                  <p class="reflection-a">[Describe the problem you framed, the Figma prototype built, and the user need it addresses.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">2. Data Engineering Concepts, Tools &amp; Practices Applied</div>
+                  <p class="reflection-a">[Explain how Design Thinking stages, Figma wireframing, and ethical data-flow design were applied.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">3. Meaningful Challenge, Decision, or Limitation</div>
+                  <p class="reflection-a">[Highlight a key trade-off during ideation or user testing and how your team adapted the prototype.]</p>
+                </div>
+                <div class="reflection-item">
+                  <div class="reflection-q">4. How This Demonstrates SCST1133 CLO3</div>
+                  <p class="reflection-a">[Connect the prototype to CLO3: developing a responsible, ethically aware data ecosystem solution.]</p>
+                </div>
+                <div class="reflection-item full-width">
+                  <div class="reflection-q">5. Concrete Improvement or Next Step</div>
+                  <p class="reflection-a">[State one specific usability, accessibility, or backend data-pipeline enhancement you would build next.]</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ARTIFACT 7: Data Acquisition Work -->
           <article class="artifact-card" data-category="data-acquisition" data-clos="CLO2">
             <div class="artifact-header">
               <div>
-                <div class="artifact-meta">Artifact 05 · Lifecycle Practice · [Insert Assignment Date]</div>
+                <div class="artifact-meta">Artifact 07 · Lifecycle Practice · [Insert Assignment Date]</div>
                 <h3 class="artifact-title">Data Acquisition Work — Dataset, Method &amp; Quality Check</h3>
               </div>
               <div class="artifact-badges">
@@ -639,11 +768,11 @@
               </div>
             </div>
 
-            <button type="button" class="reflection-toggle" data-target="ref-5" aria-expanded="false">
-              <span>Reflection on Artifact 05 (5 Required Prompts)</span>
+            <button type="button" class="reflection-toggle" data-target="ref-7" aria-expanded="false">
+              <span>Reflection on Artifact 07 (5 Required Prompts)</span>
               <span class="toggle-label">Read 5-Part Reflection ▼</span>
             </button>
-            <div id="ref-5" class="reflection-body">
+            <div id="ref-7" class="reflection-body">
               <div class="reflection-grid">
                 <div class="reflection-item">
                   <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
@@ -669,17 +798,16 @@
             </div>
           </article>
 
-          <!-- ARTIFACT 6: Presentations & Other Selected Evidence -->
+          <!-- ARTIFACT 8: Presentations & Other Selected Evidence -->
           <article class="artifact-card" data-category="other-evidence" data-clos="CLO1,CLO2,CLO3">
             <div class="artifact-header">
               <div>
-                <div class="artifact-meta">Artifact 06 · Supporting Technical Evidence · Nov–Dec 2026</div>
+                <div class="artifact-meta">Artifact 08 · Supporting Technical Evidence · Nov–Dec 2026</div>
                 <h3 class="artifact-title">Presentations &amp; Supporting Cloud / Computing Evidence</h3>
               </div>
               <div class="artifact-badges">
                 <span class="tag tag-clo1">CLO1</span>
                 <span class="tag tag-clo2">CLO2</span>
-                
               </div>
             </div>
 
@@ -705,11 +833,11 @@
               </div>
             </div>
 
-            <button type="button" class="reflection-toggle" data-target="ref-6" aria-expanded="false">
-              <span>Reflection on Artifact 06 (5 Required Prompts)</span>
+            <button type="button" class="reflection-toggle" data-target="ref-8" aria-expanded="false">
+              <span>Reflection on Artifact 08 (5 Required Prompts)</span>
               <span class="toggle-label">Read 5-Part Reflection ▼</span>
             </button>
-            <div id="ref-6" class="reflection-body">
+            <div id="ref-8" class="reflection-body">
               <div class="reflection-grid">
                 <div class="reflection-item">
                   <div class="reflection-q">1. What Was Created / Contributed &amp; Purpose</div>
