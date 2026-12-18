@@ -96,10 +96,10 @@
 
   applyArtifactFilter();
 
-  // 4. Reflection Accordions
-  const reflectionToggles = document.querySelectorAll(".reflection-toggle");
+  // 4. Reference Materials Accordions
+  const referenceToggles = document.querySelectorAll(".reference-toggle");
 
-  function setReflectionState(btn, open) {
+  function setReferenceState(btn, open) {
     const targetId = btn.getAttribute("data-target");
     const panel = document.getElementById(targetId);
     if (!panel) return;
@@ -111,10 +111,10 @@
     }
   }
 
-  reflectionToggles.forEach((btn) => {
+  referenceToggles.forEach((btn) => {
     btn.addEventListener("click", () => {
       const isOpen = btn.getAttribute("aria-expanded") === "true";
-      setReflectionState(btn, !isOpen);
+      setReferenceState(btn, !isOpen);
     });
   });
 
