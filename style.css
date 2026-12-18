@@ -924,16 +924,11 @@ a:hover {
 }
 
 .artifact-title {
-  margin: 4px 0 4px;
+  margin: 0;
   font-family: var(--font-serif);
   font-size: 1.32rem;
   font-weight: 600;
   letter-spacing: -0.015em;
-}
-
-.artifact-meta {
-  font-size: 0.83rem;
-  color: var(--text-muted);
 }
 
 .artifact-badges {
