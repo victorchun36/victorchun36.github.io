@@ -917,7 +917,7 @@ a:hover {
 .artifact-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 14px;
@@ -1229,6 +1229,12 @@ a:hover {
 
 .reference-body.open {
   display: block;
+}
+
+.reference-body .artifact-desc {
+  margin: 0 0 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
 }
 
 .reference-body .evidence-box {
